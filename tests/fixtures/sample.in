@@ -1,0 +1,13 @@
+UR user1 analyst,experimentalist
+UR user2 admin
+C user1 id1 "value1"
+C user1 id2 "value2"
+C user1 id3 "value3"
+C user1 id4 "value4"
+E user2 id1 id2
+E user2 id2 id3
+E user2 id4 id1
+R user1 id1
+R user2 id1
+L user1 id1
+L user2 id1
